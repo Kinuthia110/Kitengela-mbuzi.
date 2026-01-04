@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goat Market | Premium Meat, Wool & Hides</title>
+    <meta name="description" content="Premium goat meat products, high-quality wool, and durable hides. Farm-to-table freshness with sustainable practices.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8B4513",
+                        secondary: "#D2691E",
+                        accent: "#F5DEB3",
+                        dark: "#5D4037",
+                        light: "#FFF8E1"
+                    },
+                    fontFamily: {
+                        'display': ['"Playfair Display"', 'serif'],
+                        'body': ['"Open Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-light font-body text-gray-800">
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-paw text-white text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold font-display text-primary">Goat Market</h1>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Home</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Products</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">About</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Farm</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Contact</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-shopping-cart text-primary"></i>
+                        <span class="absolute -top-1 -right-1 bg-secondary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </button>
+                    <button class="md:hidden p-2" id="menu-toggle">
+                        <i class="fas fa-bars text-primary text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden py-4 border-t" id="mobile-menu">
+                <div class="flex flex-col space-y-3">
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium">Home</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium">Products</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium">About</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium">Farm</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-primary font-medium">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-r from-primary to-dark text-white">
+        <div class="container mx-auto px-4 py-16 md:py-24">
+            <div class="max-w-3xl">
+                <h2 class="text-4xl md:text-5xl font-bold font-display mb-6">Premium Goat Products</h2>
+                <p class="text-xl mb-8 opacity-90">Farm-fresh meat, luxurious wool, and durable hides from ethically raised goats. Sustainable farming practices since 1995.</p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-secondary hover:bg-orange-700 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105">
+                        Shop Products
+                    </button>
+                    <button class="bg-transparent border-2 border-white hover:bg-white hover:text-primary text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300">
+                        Visit Our Farm
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-primary/50 to-transparent"></div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold font-display text-center text-primary mb-12">Our Products</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Meat Products -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=10" alt="Premium goat meat cuts on display" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-drumstick-bite text-red-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold font-display text-dark">Meat Products</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Premium cuts, ground meat, and specialty items from grass-fed goats. All our meat is processed in USDA-certified facilities.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Goat Chops</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Ground Goat</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Goat Leg Roasts</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Specialty Sausages</li>
+                        </ul>
+                        <button class="w-full bg-primary hover:bg-dark text-white font-semibold py-3 rounded-lg transition-colors duration-300">
+                            Browse Meat Products
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Wool Products -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=11" alt="Soft goat wool products and yarn" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-wool text-blue-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold font-display text-dark">Wool & Fiber</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Luxurious cashmere and mohair wool from our Angora goats. Perfect for knitting, weaving, and textile production.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Raw Wool Fleeces</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Spun Yarn</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Knitting Kits</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Wool Batts</li>
+                        </ul>
+                        <button class="w-full bg-primary hover:bg-dark text-white font-semibold py-3 rounded-lg transition-colors duration-300">
+                            Browse Wool Products
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hides & Leather -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=12" alt="Quality goat hides and leather goods" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-tshirt text-amber-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold font-display text-dark">Hides & Leather</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Durable goat hides and premium leather for crafting, upholstery, and traditional uses. Vegetable-tanned options available.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Raw Hides</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Tanned Leather</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Rug-Size Hides</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Crafting Pieces</li>
+                        </ul>
+                        <button class="w-full bg-primary hover:bg-dark text-white font-semibold py-3 rounded-lg transition-colors duration-300">
+                            Browse Hides & Leather
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold font-display text-center text-primary mb-12">Featured Products</h2>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-light rounded-xl p-4 hover:shadow-lg transition-shadow duration-300">
+                    <div class="h-40 mb-4 overflow-hidden rounded-lg">
+                        <img src="https://picsum.photos/300/300?random=20" alt="Premium goat chops package" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <h4 class="font-bold text-dark mb-2">Premium Goat Chops</h4>
+                    <p class="text-gray-600 text-sm mb-3">Tender, grass-fed goat chops. Perfect for grilling.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-primary">$24.99/lb</span>
+                        <button class="bg-secondary hover:bg-orange-700 text-white text-sm py-1 px-4 rounded transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-xl p-4 hover:shadow-lg transition-shadow duration-300">
+                    <div class="h-40 mb-4 overflow-hidden rounded-lg">
+                        <img src="https://picsum.photos/300/300?random=21" alt="Cashmere wool yarn bundle" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <h4 class="font-bold text-dark mb-2">Cashmere Wool Yarn</h4>
+                    <p class="text-gray-600 text-sm mb-3">Luxurious 100% cashmere yarn. 200 yards.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-primary">$32.50/skein</span>
+                        <button class="bg-secondary hover:bg-orange-700 text-white text-sm py-1 px-4 rounded transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-xl p-4 hover:shadow-lg transition-shadow duration-300">
+                    <div class="h-40 mb-4 overflow-hidden rounded-lg">
+                        <img src="https://picsum.photos/300/300?random=22" alt="Goat hide rug" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <h4 class="font-bold text-dark mb-2">Goat Hide Rug</h4>
+                    <p class="text-gray-600 text-sm mb-3">Natural goat hide rug. Approx. 4x6 feet.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-primary">$189.99</span>
+                        <button class="bg-secondary hover:bg-orange-700 text-white text-sm py-1 px-4 rounded transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-xl p-4 hover:shadow-lg transition-shadow duration-300">
+                    <div class="h-40 mb-4 overflow-hidden rounded-lg">
+                        <img src="https://picsum.photos/300/300?random=23" alt="Ground goat meat package" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <h4 class="font-bold text-dark mb-2">Ground Goat Meat</h4>
+                    <p class="text-gray-600 text-sm mb-3">1 lb package. Perfect for burgers and stews.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-primary">$18.99/lb</span>
+                        <button class="bg-secondary hover:bg-orange-700 text-white text-sm py-1 px-4 rounded transition-colors">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold font-display mb-6">Our Sustainable Farm</h2>
+                    <p class="mb-6 opacity-90">For over 25 years, our family has been raising goats using ethical, sustainable practices. Our animals graze on open pastures, resulting in superior quality meat, wool, and hides.</p>
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">250+</h4>
+                            <p class="opacity-80">Happy Goats</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">25+</h4>
+                            <p class="opacity-80">Years Experience</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">100%</h4>
+                            <p class="opacity-80">Grass-Fed</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">500+</h4>
+                            <p class="opacity-80">Satisfied Customers</p>
+                        </div>
+                    </div>
+                    <button class="bg-secondary hover:bg-orange-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300">
+                        Learn About Our Farm
+                    </button>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://picsum.photos/600/400?random=30" alt="Goats grazing on our sustainable farm" class="w-full h-auto" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-accent">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-bold font-display text-primary mb-6">Join Our Newsletter</h2>
+                <p class="text-gray-700 mb-8">Get updates on new products, seasonal specials, and farm news. Plus, receive 10% off your first order!</p>
+                <form class="flex flex-col md:flex-row gap-4">
+                    <input type="email" placeholder="Your email address" class="flex-grow px-6 py-4 rounded-lg border-2 border-primary/20 focus:border-primary focus:outline-none">
+                    <button type="submit" class="bg-primary hover:bg-dark text-white font-semibold py-4 px-8 rounded-lg transition-colors duration-300 whitespace-nowrap">
+                        Subscribe Now
+                    </button>
+                </form>
+                <p class="text-gray-600 text-sm mt-4">We respect your privacy. Unsubscribe at any time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-paw text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold font-display">Goat Market</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6">Providing premium goat products with sustainable farming practices since 1995.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-primary/30 hover:bg-primary rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary/30 hover:bg-primary rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary/30 hover:bg-primary rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Goat Meat</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Wool & Fiber</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Hides & Leather</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Seasonal Specials</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Bulk Orders</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Our Farm</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Sustainability</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-secondary mt-1 mr-3"></i>
+                            <span class="text-gray-300">123 Farm Road, Ruralville, CA 90210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-secondary mr-3"></i>
+                            <span class="text-gray-300">(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-secondary mr-3"></i>
+                            <span class="text-gray-300">info@goatmarket.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Goat Market. All rights reserved. | <a href="#" class="hover:text-white transition-colors">Privacy Policy</a> | <a href="#" class="hover:text-white transition-colors">Terms of Service</a></p>
+                <p class="mt-2 text-sm">USDA Certified | Animal Welfare Approved | Sustainable Farming Certified</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent -->
+    <div class="fixed bottom-0 left-0 right-0 bg-primary text-white p-4 shadow-lg transform translate-y-full transition-transform duration-300" id="cookie-consent">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="mb-4 md:mb-0">
+                <p class="text-sm">We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+            </div>
+            <div class="flex space-x-4">
+                <button class="text-sm underline hover:text-accent transition-colors" id="cookie-policy">Cookie Policy</button>
+                <button class="bg-secondary hover:bg-orange-700 text-white text-sm py-2 px-6 rounded transition-colors" id="accept-cookies">Accept Cookies</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data definitions
+        const products = [
+            { "id": 1, "name": "Premium Goat Chops", "price": 24.99, "category": "meat" },
+            { "id": 2, "name": "Cashmere Wool Yarn", "price": 32.50, "category": "wool" },
+            { "id": 3, "name": "Goat Hide Rug", "price": 189.99, "category": "hides" },
+            { "id": 4, "name": "Ground Goat Meat", "price": 18.99, "category": "meat" }
+        ];
+
+        const cartItems = [
+            { "id": 1, "name": "Goat Chops", "quantity": 2 },
+            { "id": 2, "name": "Wool Yarn", "quantity": 1 }
+        ];
+
+        // Toggle mobile menu
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+            const icon = this.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Handle navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = this.getAttribute('href');
+                alert("Navigating to: " + (target === "#" ? "Home" : target.substring(1)));
+            });
+        });
+
+        // Handle product buttons
+        document.querySelectorAll('button:contains("Add to Cart")').forEach(button => {
+            button.addEventListener('click', function() {
+                const productName = this.closest('.bg-light').querySelector('h4').textContent;
+                alert("Added " + productName + " to cart!");
+                
+                // Update cart count
+                const cartCount = document.querySelector('.bg-secondary');
+                let currentCount = parseInt(cartCount.textContent);
+                cartCount.textContent = currentCount + 1;
+            });
+        });
+
+        // Newsletter form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            if (email) {
+                alert("Thank you for subscribing with: " + email + "\nCheck your email for the 10% discount code!");
+                this.reset();
+            }
+        });
+
+        // Cookie consent
+        setTimeout(() => {
+            document.getElementById('cookie-consent').classList.remove('translate-y-full');
+        }, 2000);
+
+        document.getElementById('accept-cookies').addEventListener('click', function() {
+            document.getElementById('cookie-consent').classList.add('translate-y-full');
+            localStorage.setItem('cookiesAccepted', 'true');
+        });
+
+        document.getElementById('cookie-policy').addEventListener('click', function() {
+            alert("Our cookie policy: We use essential cookies for site functionality and analytics cookies to improve user experience. No personal data is shared with third parties.");
+        });
+
+        // Check if cookies were already accepted
+        if (localStorage.getItem('cookiesAccepted') === 'true') {
+            document.getElementById('cookie-consent').classList.add('translate-y-full');
+        }
+    </script>
+</body>
+</html>
